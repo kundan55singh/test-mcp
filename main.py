@@ -190,7 +190,8 @@ def summarize(
 @mcp.resource("expense://categories", mime_type="application/json")
 def categories():
     with open(CATEGORIES_PATH, "r", encoding="utf-8") as f:
-        return f.read()
+     return f.read()
+
 
 # ---------- RUN ----------
 if __name__ == "__main__":
